@@ -1,0 +1,16 @@
+[project]
+name = "researchgraph-ai"
+version = "0.1.0"
+description = "Multimodal research copilot with arXiv ingestion, PDF parsing, hybrid retrieval, reranking, and local LLM generation."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["backend/tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]
